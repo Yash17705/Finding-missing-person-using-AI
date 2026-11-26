@@ -1,0 +1,38 @@
+### Python ###
+*.pyc
+*.pyo
+__pycache__/
+
+### Virtual Environment ###
+venv/
+.venv/
+env/
+
+### App-generated files ###
+sqlite_database.db
+classifier.pkl
+classifier_cache.txt
+face_landmarker.task
+
+### Sensitive config ###
+login_config.yml
+.env
+*.env
+
+### Runtime photo storage (UUID images uploaded by users) ###
+resources/
+
+### Demo / seeding data ###
+scripts/bulk_data/
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+
+### Editor ###
+.vscode/
+.idea/
+
+### Misc ###
+CLAUDE.md
