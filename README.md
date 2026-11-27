@@ -120,8 +120,7 @@ Finding-missing-person-using-AI/
 Clone the repository and set up a virtual environment:
 
 ```bash
-# Clone repository
-git clone https://github.com/gaganmanku96/Finding-missing-person-using-AI.git
+
 cd Finding-missing-person-using-AI
 
 # Create virtual environment
